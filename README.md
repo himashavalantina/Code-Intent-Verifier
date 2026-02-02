@@ -29,6 +29,6 @@ The <strong>Code Intent Verifier</strong> is a research-focused IDE plugin desig
 </ul>
 
 <h3>Target Audience:</h3>
-<p>
+<ul>
 Software engineers, students, and researchers interested in AI-assisted software quality and intent verification.
-</p>
+</ul>
