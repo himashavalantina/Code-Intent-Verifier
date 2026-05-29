@@ -24,7 +24,7 @@ The <strong>Code Intent Verifier</strong> is a research-focused IDE plugin desig
 <ul>
   <li>JavaParser for AST parsing</li>
   <li>LLM/Rule-based reasoning engine for intent checking</li>
-  <li>VS Code Extension API / IntelliJ Plugin API for IDE integration</li>
+  <li>Visual Studios Code Extension API / IntelliJ Plugin API for IDE integration</li>
   <li>Web-based demo optional</li>
 </ul>
 
